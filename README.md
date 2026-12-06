@@ -39,6 +39,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0678-valid-parenthesis-string](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
+| [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
@@ -110,5 +111,6 @@ My LeetCode problem solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
