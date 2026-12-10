@@ -7,6 +7,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0836-rectangle-overlap](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0836-rectangle-overlap) |
+| [1015-smallest-integer-divisible-by-k](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1922-count-good-numbers](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1922-count-good-numbers) |
 | [1952-three-divisors](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1952-three-divisors) |
@@ -61,6 +62,7 @@ My LeetCode problem solutions
 ## Hash Table
 |  |
 | ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Recursion
@@ -113,4 +115,8 @@ My LeetCode problem solutions
 | ------- |
 | [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [1015-smallest-integer-divisible-by-k](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 <!---LeetCode Topics End-->
