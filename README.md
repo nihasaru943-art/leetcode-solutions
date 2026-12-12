@@ -46,6 +46,7 @@ My LeetCode problem solutions
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3498-reverse-degree-of-a-string](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Simulation
 |  |
 | ------- |
@@ -122,6 +123,7 @@ My LeetCode problem solutions
 | ------- |
 | [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
 ## Pigeonhole Principle
 |  |
 | ------- |
