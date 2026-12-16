@@ -58,6 +58,7 @@ My LeetCode problem solutions
 ## Array
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -125,6 +126,7 @@ My LeetCode problem solutions
 ## Two Pointers
 |  |
 | ------- |
+| [0027-remove-element](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
