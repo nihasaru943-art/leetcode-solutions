@@ -58,6 +58,7 @@ My LeetCode problem solutions
 ## Array
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -118,11 +119,13 @@ My LeetCode problem solutions
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [3884-first-matching-character-from-both-ends](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3983-subsequence-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3983-subsequence-after-one-replacement) |
