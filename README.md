@@ -40,6 +40,7 @@ My LeetCode problem solutions
 ## String
 |  |
 | ------- |
+| [0058-length-of-last-word](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0058-length-of-last-word) |
 | [0678-valid-parenthesis-string](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0678-valid-parenthesis-string) |
 | [0696-count-binary-substrings](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0696-count-binary-substrings) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
