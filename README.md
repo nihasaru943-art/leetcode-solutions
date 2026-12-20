@@ -6,6 +6,7 @@ My LeetCode problem solutions
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0066-plus-one) |
 | [0836-rectangle-overlap](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -60,6 +61,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
