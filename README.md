@@ -7,6 +7,7 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0066-plus-one) |
+| [0319-bulb-switcher](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0319-bulb-switcher) |
 | [0836-rectangle-overlap](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0836-rectangle-overlap) |
 | [1015-smallest-integer-divisible-by-k](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1015-smallest-integer-divisible-by-k) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -146,4 +147,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
