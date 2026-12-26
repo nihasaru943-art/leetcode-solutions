@@ -58,6 +58,7 @@ My LeetCode problem solutions
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2295-replace-elements-in-an-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3498-reverse-degree-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Array
 |  |
 | ------- |
@@ -74,6 +75,7 @@ My LeetCode problem solutions
 | [3483-unique-3-digit-even-numbers](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -81,6 +83,7 @@ My LeetCode problem solutions
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2295-replace-elements-in-an-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2295-replace-elements-in-an-array) |
 | [3483-unique-3-digit-even-numbers](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3483-unique-3-digit-even-numbers) |
+| [3842-toggle-light-bulbs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Recursion
 |  |
 | ------- |
@@ -130,6 +133,7 @@ My LeetCode problem solutions
 | [0088-merge-sorted-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
