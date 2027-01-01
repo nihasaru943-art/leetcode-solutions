@@ -93,6 +93,7 @@ My LeetCode problem solutions
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0278-first-bad-version) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sliding Window
@@ -155,4 +156,8 @@ My LeetCode problem solutions
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/nihasaru943-art/leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
